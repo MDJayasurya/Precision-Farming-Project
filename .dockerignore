@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.git/
+.gitignore
+.gitattributes
+soil_results.db
+static/uploads/*
+!static/uploads/.gitkeep
